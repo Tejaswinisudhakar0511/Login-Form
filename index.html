@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Page</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url("https://images.unsplash.com/photo-1508780709619-79562169bc64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80") no-repeat center center/cover;
+            font-family: Arial, sans-serif;
+        }
+        .container{
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+            border-radius: 25px;
+            width: 40%;
+            max-width: 500px;
+            font-size: large;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: white;
+            padding: 50px;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            transform: scale(0.9);
+            transition: all 0.5s ease-in-out;
+        }
+        .container:hover{
+            transform: scale(1);
+            box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.8);
+        }
+        h1{
+            margin-bottom: 20px;
+        }
+        input{
+            width: 300px;
+            height: 40px;
+            border: none;
+            border-radius: 50px;
+            padding-left: 20px;
+            margin: 10px 0;
+            font-size: 16px;
+            outline: none;
+        }
+        button{
+            width: 160px;
+            height: 45px;
+            background-color:rgb(0, 0, 0);
+            font-size: large;
+            color:rgb(255,255,255);
+            border:2px solid white;
+            border-radius:30px;
+            cursor: pointer;
+            transition: all 0.3s ease-in-out;
+        }
+        button:hover{
+            background-color: white;
+            color: black;
+            transform: scale(1.05);
+        }
+        ::placeholder{
+            font-size: medium;
+            color: gray;
+        }
+        .signup-text{
+            font-size: medium;
+            margin-top: 20px;
+        }
+        .signup-text a{
+            color: yellow;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .signup-text a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Login Form</h1>
+        <form>
+            <input type="text" placeholder="Enter your Name">
+            <input type="number" placeholder="Enter your Number">
+            <input type="email" placeholder="Enter your Email">
+            <input type="password" placeholder="Enter your Password">
+            <button>Sign in</button>
+        </form>
+        <div class="signup-text">
+            Don’t have an account? <a href="#">Sign up</a>
+        </div>
+    </div>
+</body>
+</html>
